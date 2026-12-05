@@ -1,3 +1,7 @@
+/**
+ * Krishna Bot - Instagram DM Command Bot
+ * Author: Mithun
+ */
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -89,7 +93,7 @@ async function main() {
   await ig.realtime.connect({
     irisData: await ig.feed.directInbox().request(),
   });
-  console.log(`🤖 ${BOT_NAME} চালু`);
+  console.log(`🤖 ${BOT_NAME} চালু (by ${config.author})`);
 }
 
 // Render-এর জন্য ছোট ওয়েব সার্ভার (UptimeRobot ping এখানে পড়বে)
