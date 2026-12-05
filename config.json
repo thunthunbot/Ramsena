@@ -1,7 +1,13 @@
 {
   "botName": "Krishna Bot",
+  "author": "Mithun",
+  "ownerName": "Mithun",
   "admins": ["আপনার_INSTAGRAM_USER_ID"],
-  "aiModel": "llama-3.3-70b-versatile",
+  "ai": {
+    "url": "https://ai-api-sagor.vercel.app/sagor",
+    "key": "sagor",
+    "memoryLimit": 3
+  },
   "cooldownMs": 3000,
   "replyDelayMinMs": 1000,
   "replyDelayMaxMs": 2000
